@@ -1,0 +1,727 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-style: normal;
+  font-family: "Chakra Petch", sans-serif;
+}
+::selection {
+  background-color: #cbfe1c;
+  color: white;
+}
+
+a.navbar-brand {
+  color: #cbfe1c;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+nav.navbar {
+  background-color: #0b0e13;
+  height: 4.5rem;
+}
+.logo {
+  color: #cbfe1c;
+}
+a.nav-item11.nav-link {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  transition-duration: 0.5s;
+  transition-property: all;
+}
+li.nav-item > a.nav-item11.nav-link:hover {
+  color: #cbfe1c !important;
+}
+.nav-home {
+  color: #cbfe1c !important;
+}
+.navbar-brand:focus,
+.navbar-brand:hover {
+  color: #cbfe1c;
+}
+.icon > svg {
+  cursor: pointer;
+  width: 1.3rem;
+  height: 1.3rem;
+  transition-duration: 0.5s;
+  transition-property: all;
+}
+.icon > svg:hover {
+  color: #cbfe1c;
+}
+.Sign {
+  background-color: #cbfe1c;
+  color: #0b0e13;
+  transition-duration: 0.15s;
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+.Sign:hover {
+  background-color: color-mix(in oklab, #cbfe1c 80%, transparent);
+  color: #0b0e13;
+}
+section.hero {
+  background-image: url(../assests/images/hero-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+.inner-hero {
+  background-color: #000000e7;
+  padding-block: 7rem 4rem;
+}
+h1.text-white {
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 75px;
+  font-family: "Days One", sans-serif;
+}
+h1.text-white > span {
+  display: block;
+  color: #cbfe1c;
+  font-family: "Days One", sans-serif;
+}
+.content > p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  color: #d1d5dc;
+}
+.bttn > button {
+  background-color: #cbfe1c;
+  transition-duration: 0.5s;
+  transition-property: all;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  border: 3px solid #cbfe1c;
+  padding-inline: 1.8rem;
+  padding-block: 1rem;
+}
+.bttn > button:hover {
+  background-color: #cbfe1c;
+  color: #0b0e13;
+}
+
+.bttn > button.watch {
+  color: #cbfe1c;
+  background-color: transparent;
+  transition-duration: 0.3s;
+  transition-property: all;
+  border: 3px solid #cbfe1c;
+}
+.bttn > button.watch:hover {
+  color: black;
+  background-color: #cbfe1c;
+}
+.carousel > div > button.watch {
+  color: #cbfe1c;
+  background-color: transparent;
+  transition-duration: 0.3s;
+  transition-property: all;
+  border: 3px solid #cbfe1c;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 28px;
+}
+.carousel > div > button.watch:hover {
+  color: black;
+  background-color: #cbfe1c;
+}
+.image {
+  display: flex;
+  width: 50%;
+  justify-content: end;
+}
+.image > img {
+  width: 90%;
+  border-radius: 1rem;
+  border: 6px solid #cbfe1c;
+}
+.image > .d-flex {
+  position: absolute;
+  bottom: -1.5rem;
+  left: -2rem;
+  background-color: #0a0f12;
+}
+.image > .d-flex > svg {
+  color: white;
+  width: 1.8rem;
+  height: 1.8rem;
+  color: #cbfe1c;
+}
+.image > .d-flex > p {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #99a1af;
+}
+.image > .d-flex > p > span {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  color: white;
+}
+.box {
+  width: 208px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+}
+.Premium-box {
+  background-color: transparent;
+  display: flex;
+  width: 210px;
+  justify-content: center;
+  align-items: center;
+  height: 2.5rem;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #aad61b;
+}
+.Premium-box::after {
+  content: "";
+  position: absolute;
+  width: 5rem;
+  height: 0.2rem;
+  right: -51px;
+  background-image: linear-gradient(to right, #cbff1d, transparent);
+  top: 17px;
+}
+.Premium-box > p::before {
+  content: "";
+  position: absolute;
+  width: 5rem;
+  height: 0.2rem;
+  left: -51px;
+  top: 17px;
+  background-image: linear-gradient(to left, #cbff1d, transparent);
+}
+.Premium-box > p {
+  padding: 0;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #aad61b;
+  font-family: "charka petch", sans-serif;
+  letter-spacing: 2px;
+}
+.featured-h {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 48px;
+  color: white;
+  font-family: "Days One", sans-serif;
+}
+.carousel-inner > .carousel-item > div > div > img {
+  width: 100%;
+}
+.carousel-inner > .carousel-item > div > div {
+  width: 32%;
+}
+.carousel-control-next,
+.carousel-control-prev {
+  position: relative;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  padding: 0;
+  color: #fff;
+  text-align: center;
+  background-color: transparent;
+  filter: var(--bs-carousel-control-icon-filter);
+  border: 2px solid #c2c2cf42;
+  opacity: 0.5;
+  border-radius: 3rem;
+  transition: opacity 0.15s ease;
+  transition-duration: 0.2s;
+  transition-property: all;
+}
+.carousel-control-next:hover,
+.carousel-control-prev:hover {
+  border: 2px solid #cbfe1c;
+  color: #cbfe1c;
+}
+.carousel-control-prev > svg,
+.carousel-control-next > svg {
+  width: 1.4rem;
+  height: 1.4rem;
+}
+.imga {
+  transition-duration: 0.3s;
+  transition-property: all;
+  cursor: pointer;
+}
+.ADVENTURE > svg {
+  color: #cbfe1c;
+  width: 1rem;
+  height: 1rem;
+}
+.ADVENTURE {
+  padding-inline: 0.5rem;
+  padding-block: 0.2rem;
+  width: fit-content;
+  background-color: #34532397;
+  border-radius: 2rem;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 16px;
+}
+p.Alien {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 28px;
+  color: black;
+  bottom: -12rem;
+  transition-duration: 0.3s;
+  transition-property: all;
+  overflow: hidden;
+}
+.imaga:hover > p.Alien {
+  bottom: 0;
+  z-index: 1;
+}
+.imaga {
+  transition-duration: 0.2s;
+  transition-property: all;
+  overflow: hidden;
+}
+.imaga > div.ADVENTURE-2 {
+  top: -12rem;
+  transition-duration: 0.3s;
+  transition-property: all;
+  z-index: -10;
+}
+.imaga:hover > div.ADVENTURE-2 {
+  top: 0;
+  z-index: 1;
+}
+.imaga:hover {
+  background-color: #c9fe1c71;
+  top: 0;
+  border: 4px solid #cbfe1c;
+}
+.carousel-inner > .carousel-item {
+  transition-duration: 0.5s;
+  transition-property: all;
+}
+.featured-h > p > span {
+  color: #cbfe1c;
+}
+.row {
+  background-color: transparent;
+}
+.row > .col-lg-3 {
+  background-color: transparent;
+  transition-duration: 0.5s;
+  transition-property: all;
+  overflow: hidden;
+}
+.row > .col-lg-3:hover > div > .layer {
+  top: 1rem;
+  left: 2rem;
+}
+.row > .col-lg-3:hover > div > .layer-1 {
+  bottom: 1rem;
+  right: 2rem;
+}
+.row > .col-lg-3:hover > div.d-flex {
+  border: 2px solid #cbfe1c;
+}
+.row > .col-lg-3:hover > div > span {
+  color: black;
+  background-color: #cbfe1c;
+}
+.row > .col-lg-3 > div.d-flex {
+  background-color: #1b1a1b;
+  transition-duration: 0.5s;
+  transition-property: all;
+}
+.row > .col-lg-3 > div > span {
+  transition-duration: 0.5s;
+  transition-property: all;
+  color: #cbfe1c;
+  background-color: #1f2839;
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.row > .col-lg-3 > div > span > svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+.layer {
+  border-top: 24px solid #cbfe1c;
+  border-right: 24px solid transparent;
+  transition-duration: 0.5s;
+  transition-property: all;
+  top: -1rem;
+  left: -1rem;
+}
+.layer-1 {
+  border-bottom: 24px solid #cbfe1c;
+  border-left: 24px solid transparent;
+  transition-duration: 0.5s;
+  transition-property: all;
+  bottom: -1rem;
+  right: -2rem;
+}
+h2.text-white,
+h2.text-white > p {
+  font-family: "Days One", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 25px;
+}
+.col-lg-3 > .d-flex > img {
+  width: 100%;
+  height: 16rem;
+}
+div.position-relative.left-scrool > .d-inline > img {
+  width: 6rem;
+  height: 6rem;
+  border-radius: 1rem;
+  animation: 4s linear infinite logo;
+  animation-fill-mode: forwards;
+  position: relative;
+  transition-duration: 4s;
+  transition-property: all;
+}
+@keyframes logo {
+  0% {
+    transform: translate(0%);
+  }
+  100% {
+    transform: translate(-100%);
+  }
+}
+div.position-relative.right-scrool > .d-inline > img {
+  width: 6rem;
+  height: 6rem;
+  border-radius: 1rem;
+  animation: 6s linear infinite right-scrool;
+  animation-fill-mode: forwards;
+  position: relative;
+}
+@keyframes right-scrool {
+  0% {
+    transform: translate(-50%);
+  }
+  100% {
+    transform: translate(0%);
+  }
+}
+.position-relative.overflow-hidden::before {
+  --color-primary: #cbfe1c;
+  content: "";
+  width: 70%;
+  margin: auto;
+  margin-bottom: 5rem;
+  height: 2px;
+  position: relative;
+  top: 0;
+  display: block;
+  background-color: #cbfe1c;
+  box-shadow:
+    0 0 10px var(--color-primary),
+    0 0 20px #cbfe1c4d;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-primary) 20%,
+    var(--color-primary) 80%,
+    transparent
+  );
+}
+.container > .my-2 > p {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 28px;
+  color: #99a1af;
+  text-align: center;
+  margin-top: 2rem;
+}
+.card-body > h5,
+.card-body > h5 > span {
+  font-family: "Days One", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+.card-body {
+  height: 100%;
+  overflow: hidden;
+}
+.card-body > p.card-text {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: rgb(203, 254, 28);
+}
+.card-body > p.card-text > span {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #99a1af;
+}
+span.PHANTOM {
+  right: 1rem;
+  bottom: 2rem;
+  writing-mode: vertical-rl;
+  color: #cbfe1c;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 28px;
+  font-family: "Chakra Petch", sans-serif;
+}
+.card {
+  border: 0;
+  border-radius: 1rem;
+  height: 20rem;
+  cursor: pointer;
+}
+.card > .card-body::before {
+  content: "";
+  background: inherit;
+  backdrop-filter: grayscale() brightness(0.9);
+  z-index: 1;
+  height: 100%;
+  transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  transform: translateY(0);
+}
+.card:hover > .card-body::before {
+  transform: translateY(-100%);
+}
+.card > img {
+  height: 100%;
+  border-radius: 1rem;
+}
+.col-12 > div > span > svg {
+  width: 1.8rem;
+  height: 1.8rem;
+}
+
+.col-12 > div > span {
+  width: 4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 4rem;
+  background-color: #cbfe1c;
+  color: black;
+}
+.col-12 > div > div > h2 {
+  font-family: "Days One", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  margin: 0;
+}
+.col-12 > div > div > p {
+  font-family: "Chakra Petch", sans-serif;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #99a1af;
+}
+.Community {
+  background-image: linear-gradient(to right, #cbfe1c, #89f381);
+}
+.Community > div > h2 {
+  font-family: "Days One", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  color: black;
+}
+.Community > div > p.connect {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: black;
+  margin-top: 1.4rem;
+}
+.Community > div > a,
+.Community > div > a > span {
+  width: 3rem;
+  display: flex;
+  height: 3rem;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  color: #cbfe1c;
+}
+textarea {
+  height: 10rem;
+  resize: none;
+}
+h2.Send-us {
+  font-family: "Days One", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+}
+button.send {
+  background-color: oklab(81.537% -0.10823 0.1631);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 28px;
+  transition-duration: 0.5s;
+  transition-property: all;
+}
+button.send:hover {
+  background-color: color-mix(
+    in oklab,
+    oklab(81.537% -0.10823 0.1631) 80%,
+    transparent
+  );
+  color: black;
+}
+.form-control:focus {
+  color: white;
+  background-color: #ffffff9c;
+  outline: 0;
+}
+.form-control,
+.form-select {
+  color: rgb(0, 0, 0);
+  background-color: #ffffff62;
+  outline: 0;
+  transition-duration: 0.1s;
+  transition-property: all;
+}
+.form-control:hover,
+.form-select:hover {
+  border: 2px solid #c5ff06;
+}
+.label-22 {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  color: #d1d5dc;
+}
+.form-check-label {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #99a1af;
+}
+.col-12.text-center::before {
+  content: "";
+  width: 100%;
+  height: 0.1px;
+  border-radius: 1px;
+  display: block;
+  background-color: #99a1af3d;
+}
+.footer > div > div > h3 {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  color: #cbfe1c;
+}
+.footer > div > div > p {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #99a1af;
+}
+.footer > div > div > div > .item-foot1 > div > svg {
+  width: 2rem;
+  height: 2rem;
+  color: #c5ff06;
+}
+.footer > div > div > div > .item-foot1 > div > h3 {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  color: #cbfe1c;
+}
+.footer > div > div > div > .item-foot1 > div > p {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #99a1af;
+}
+.footer > div > div > div > .item-foot1 > div > span > a > svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  color: #bebebec5;
+  transition-duration: 0.2s;
+  transition-property: all;
+  cursor: pointer;
+}
+.footer > div > div > div > .item-foot1 > div > span > a > svg:hover {
+  color: #aad61b;
+}
+.footer > div > div > div > .item-foot2 > h3 {
+  font-family: "Days One", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  color: #f1f1f1;
+}
+.footer > div > div > div > .item-foot2 > ul > li {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #99a1af;
+  cursor: pointer;
+  margin-block: 1rem;
+}
+.footer > div > div > div > .item-foot2 > ul > li:hover {
+  color: #cbfe1c;
+}
+.d-flex.flex-wrap::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  background-color: #99a1af5d;
+  margin-block: 2rem;
+}
+.end > div > p {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #99a1af;
+}
+.end > div > a {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #99a1af;
+  transition-duration: 0.2s;
+  transition-property: all;
+}
+.end > div > a:hover {
+  color: #cbfe1c;
+}
